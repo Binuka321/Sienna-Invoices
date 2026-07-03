@@ -104,13 +104,8 @@ export default function StateContext({ children }) {
     setTotal(collect(allItems).sum());
   };
 
-  const setInvoiceId = () =>{
-    setInvoiceNumber((prev) => prev + 1);
-  }
-
   useEffect(() => {
     calculateTotal();
-    // setInvoiceId();
   });
 
   // Edit function

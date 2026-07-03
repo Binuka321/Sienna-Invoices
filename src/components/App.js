@@ -12,26 +12,10 @@ import Footer from "./Footer";
 
 function App() {
   const {
-    name,
-    setName,
-    address,
-    setAddress,
-    email,
-    setEmail,
-    phone,
-    setPhone,
-    bankName,
-    setBankName,
-    bankAccount,
-    setBankAccount,
-    website,
-    setWebsite,
     clientName,
     setClientName,
     clientAddress,
     setClientAddress,
-    invoiceNumber,
-    setInvoiceNumber,
     invoiceDate,
     setInvoiceDate,
     dueDate,
@@ -39,6 +23,7 @@ function App() {
     notes,
     setNotes,
     componentRef,
+    handleSubmit,
   } = useContext(State);
 
   return (

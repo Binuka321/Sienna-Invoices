@@ -1,8 +1,4 @@
-import { useContext } from "react";
-import { State } from "../context/stateContext";
-
 export default function MainDetails() {
-  const { name, address } = useContext(State);
 
   return (
     <>

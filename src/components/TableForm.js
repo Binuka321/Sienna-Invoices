@@ -2,7 +2,6 @@ import React, { useContext } from "react";
 import { AiOutlineDelete, AiOutlineEdit } from "react-icons/ai";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
-import DeleteModal from "./DeleteModal";
 import { State } from "../context/stateContext";
 
 export default function TableForm() {
@@ -17,8 +16,6 @@ export default function TableForm() {
     list,
     total,
     isEditing,
-    showModal,
-    setShowModal,
     handleSubmit,
     editRow,
     deleteItem,
