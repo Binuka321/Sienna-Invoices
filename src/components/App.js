@@ -23,7 +23,6 @@ function App() {
     notes,
     setNotes,
     componentRef,
-    handleSubmit,
   } = useContext(State);
 
   return (
